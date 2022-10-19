@@ -24,7 +24,7 @@
 
 ### Play Page:
 
-* **Títol**: Text principal situat a l’inici de la pàgina i centrat en l’eix horitzontal, el seu contingut és ‘LA PARAULA OCULTA.
+* **Títol**: Text principal situat a l’inici de la pàgina i centrat en l’eix horitzontal, el seu contingut és (‘LA PARAULA OCULTA’).
 * **Subtítol**: Text secundari situat sota el títol principal on es veurà el nom de l’usuari dins un text, el contingut es ‘Serà capaç {nomUsuari} d’endevinar la paraula?’.
 * **Quadrícula**: Quadrícula de 5x6 on hi haurà les paraules introduïdes per l’usuari, aquestes canvien de color segons si has encertat la posició i la lletra (verd), si has encertat només la lletra (groc) o si no has encertat ni la posició ni la lletra (marró). Aquesta quadrícula es troba sota el subtítol, centrat.
 * **Teclat virtual**: Aquest teclat interactiu constarà de diferents botons rectangulars amb vores arrodonides que tenen com a contingut una lletra de l’abecedari català, exceptuant 2 que tenen com a contingut enviar i esborrar. Aquest teclat està situat sota la quadrícula.
@@ -32,10 +32,10 @@
 ### Win Page:
 
 * **Notificació de resultat**: Text situat en la part superior de la pàgina al centre en l’eix horitzontal, on hi ha un text que notifica que has guanyat.
-* **Imatge amb moviment**: Situat sota la notificació del resultat, és una imatge amb moviment que posa ‘Victory’.
+* **Imatge amb moviment**: Situat sota la notificació del resultat, és una imatge amb moviment que posa (‘Victory’).
 
 ### Lose Page:
 
 * **Notificació de resultat**: Text situat en la part superior de la pàgina al centre en l’eix horitzontal, on hi ha un text que notifica que has perdut.
-* **Imatge amb moviment**: Situat sota la notificació del resultat, és una imatge amb moviment que posa ‘You Lose’.
+* **Imatge amb moviment**: Situat sota la notificació del resultat, és una imatge amb moviment que posa (‘You Lose’).
 * **Paraula oculta**: Situat sota la imatge amb moviment, hi ha un text que notifica a l’usuari quina era la resposta correcta de la partida corresponent.
