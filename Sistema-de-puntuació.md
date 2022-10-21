@@ -1,4 +1,3 @@
-# PUNTUACIÓ
 
 El sistema de puntuació es basa en una puntuació inicial que a mesura que anem fallant es va restant.
 La puntuació inicial es de 100 punts, a la qual només es pot arribar encertant la paraula en el primer intent.
