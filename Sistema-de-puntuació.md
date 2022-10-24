@@ -1,6 +1,6 @@
 
 El sistema de puntuació es basa en una puntuació inicial que a mesura que anem fallant es va restant.
-La puntuació inicial es de 100 punts, a la qual només es pot arribar encertant la paraula en el primer intent.
+La puntuació inicial es de 120 punts, a la qual només es pot arribar encertant la paraula en el primer intent.
 
 La puntuació s'anirà restant de la següent manera:
 - En cas de no encertar la lletra (color gris): Es restaran 4 punts per lletra.
