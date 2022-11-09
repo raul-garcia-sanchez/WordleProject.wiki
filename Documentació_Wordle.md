@@ -13,6 +13,13 @@
 * **Blau Marí (#3F8EBF)**: Afegir estils a la pàgina.
 * **Verd (#98ff96)**: Per a marcar les lletres que ha encertat la lletra i la seva posició.
 * **Verd (#027333)**: Quan posem el ratolí a sobre del botó Jugar.
+* **Blau (#1d3e53)**: Color de fons al mode fosc.
+* **Blau (#3f5f72)**: Color de fons de la barra de navegació al mode fosc.
+* **Verd (#0e3d23)**: Color quan posem el ratolí a sobre els botons mode crono i normal al mode fosc.
+* **Groc rgb(242, 226, 5)**: Color botó reset mode fosc.
+* **Groc (#b19402)**: Color quan posem el ratolí a sobre el botó reset i quan endivines una lletra que esta en la paraula.
+* **Groc (#726215)**: Color quan posem el ratolí a sobre el botó reset en mode fosc.
+* **Marró (#44320f)**: Color quan la lletra no està a la paraula.
 
 ### Landing Page:
 
