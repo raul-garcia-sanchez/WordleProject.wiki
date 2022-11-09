@@ -12,7 +12,7 @@ A més, contem amb un cronòmetre que ens afegeix 70 punts. Per cada 2 segons qu
 En cas d'aconseguir puntuació negativa l'usuari quedarà igualment amb 0 punts.
 
 ### MODE CRONO
-Aquest mode al tenir més dificultat la quantitat de punts que guanyes es superior al mode normal.
+Aquest mode al tenir més dificultat, la quantitat de punts que guanyes es superior al mode normal, ja que tens 2 minuts per encertar la paraula.
 La puntuació inicial es de 150 punts, a la qual només es pot arribar encertant la paraula en el primer intent.
 
 La puntuació s'anirà restant de la següent manera:
@@ -20,4 +20,4 @@ La puntuació s'anirà restant de la següent manera:
 - En cas d'encertar la lletra però no la seva posició (color groc): Es restaran 1 punts per lletra.
 - En cas d'encertar la lletra i la posició (color verd): Es restaran 0 punts per lletra.
 
-En cas de no tenir temps la puntuació es quedarà amb 0 punts.
+En cas que s'acabi el temps, la puntuació serà equivalent a 0 punts.
