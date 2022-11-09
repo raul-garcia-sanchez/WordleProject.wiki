@@ -20,6 +20,8 @@
 * **Groc (#b19402)**: Color quan posem el ratolí a sobre el botó reset i quan endivines una lletra que esta en la paraula.
 * **Groc (#726215)**: Color quan posem el ratolí a sobre el botó reset en mode fosc.
 * **Marró (#44320f)**: Color quan la lletra no està a la paraula.
+* **Verd-Groc(greenyellow)**: Color del header quan estem al mode neo.
+
 
 ### Landing Page:
 
